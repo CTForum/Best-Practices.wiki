@@ -1,0 +1,1 @@
+["Know Your Token": A guide to participating in token sales](http://www.kwm.com/en/hk/knowledge/insights/know-your-token-guide-on-token-sales-20170731)  A really good guide from KWM. They have been legal advisers to a few token sales in Hong Kong and Urszula was on the panel of the event we had for the Fintech Association that Brian moderated last week.

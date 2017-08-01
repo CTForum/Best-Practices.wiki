@@ -1,0 +1,22 @@
+
+=== List of Jurisdictions ===
+This is a list of jurisdictions of note (positive or negative) from an ITO/ICO perspective.  Please update with latest.  
+{| class="wikitable"
+|+Header
+!Country
+!Status
+!Last Update (yyyy/mm/dd)
+!Comments & Links
+|-
+|Singapore
+|Popular Domicile
+|2017 / 08 / 01
+|Has just clarified regulatory [http://www.mas.gov.sg/News-and-Publications/Media-Releases/2017/MAS-clarifies-regulatory-position-on-the-offer-of-digital-tokens-in-Singapore.aspx](position on ITOs.)
+|-
+|-
+|USA
+|Highly Regulated
+|2017 / 08 / 01
+|The Securities and Exchange Commission has published their first commentary about ICO/ITO [https://venturebeat.com/2017/07/25/sec-to-blockchain-community-you-are-now-regulated/](as reported on Venture Beat)
+|-
+}
